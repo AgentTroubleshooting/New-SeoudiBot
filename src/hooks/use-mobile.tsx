@@ -1,0 +1,38 @@
+import * as React from "react";
+
+const MOBILE_BREAKPOINT = 768;
+
+export function useIsMobile() {
+  const [isMobile, setIsMobile] = React.useState<boolean>(() => {
+    if (typeof window === "undefined") return false;
+    return window.innerWidth < MOBILE_BREAKPOINT;
+  });
+
+  React.useEffect(() => {
+    if (typeof window === "undefined") return;
+
+    const mql = window.matchMedia(`(max-width: ${MOBILE_BREAKPOINT - 1}px)`);
+
+    const onChange = () => {
+      setIsMobile(window.innerWidth < MOBILE_BREAKPOINT);
+    };
+
+    onChange();
+
+    if (typeof mql.addEventListener === "function") {
+      mql.addEventListener("change", onChange);
+      return () => mql.removeEventListener("change", onChange);
+    }
+
+    // Legacy Safari fallback (typed as any to avoid TS errors)
+    const legacyMql = mql as unknown as {
+      addListener: (cb: () => void) => void;
+      removeListener: (cb: () => void) => void;
+    };
+
+    legacyMql.addListener(onChange);
+    return () => legacyMql.removeListener(onChange);
+  }, []);
+
+  return isMobile;
+}
