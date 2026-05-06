@@ -1,0 +1,1 @@
+ALTER TABLE public.magazines ADD COLUMN skipped_pages jsonb NOT NULL DEFAULT '[]'::jsonb;

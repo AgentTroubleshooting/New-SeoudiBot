@@ -1,0 +1,1 @@
+ALTER TABLE public.agent_credentials ADD COLUMN lob text DEFAULT null;

@@ -1,0 +1,1 @@
+ALTER TABLE public.daily_updates ADD COLUMN sort_order integer NOT NULL DEFAULT 0;

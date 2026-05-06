@@ -1,0 +1,1 @@
+UPDATE agent_credentials SET is_active = false WHERE id = 'b17a8bb5-83d4-483c-a3ed-4c199c821460';

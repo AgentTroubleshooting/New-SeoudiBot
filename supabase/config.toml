@@ -1,0 +1,19 @@
+project_id = "nyfpxodkeavtyuaeepbz"
+
+[functions.ask-ai]
+verify_jwt = false
+
+[functions.admin-stats]
+verify_jwt = false
+
+[functions.secure-login]
+verify_jwt = false
+
+[functions.secure-data]
+verify_jwt = false
+
+[functions.extract-magazine]
+verify_jwt = false
+
+[functions.magazine-chat]
+verify_jwt = false

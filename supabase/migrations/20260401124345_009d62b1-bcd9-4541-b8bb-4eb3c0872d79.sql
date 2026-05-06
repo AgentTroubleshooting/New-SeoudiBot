@@ -1,0 +1,16 @@
+UPDATE branch_regions SET delivery_times = '["من 11 ص الي 1 م", "من 6 م الي 8  م", "من11م الي 1 ص"]'::jsonb WHERE neighborhood = 'كمبوند حورس' AND branch = 'مول العرب';
+UPDATE branch_regions SET delivery_times = '["من 11 ص الي 1 م", "من 6 م الي 8  م", "من11م الي 1 ص"]'::jsonb WHERE neighborhood = 'المنتزه' AND branch = 'مول العرب';
+UPDATE branch_regions SET delivery_times = '["من 11 ص الي 1 م", "من 6 م الي 8  م", "من11م الي 1 ص"]'::jsonb WHERE neighborhood = 'هاى لاند' AND branch = 'مول العرب';
+UPDATE branch_regions SET delivery_times = '["من 2 م الي4 م"]'::jsonb WHERE neighborhood = 'جرين بلازا' AND branch = 'مول العرب';
+UPDATE branch_regions SET delivery_times = '["من 9 ص الي 11 ص", "من 12 م الي 2 م", "من 3 م الي 5 م", "من 6 م الي 8 م", "من 8 م الي 10 م", "من 11م الي 1 بعد منتصف الليل"]'::jsonb WHERE branch = 'واترواي' AND delivery_times = '[]'::jsonb;
+UPDATE branch_regions SET delivery_times = '["من 11ص الي 1 م", "من 3 م الي 5 م", "من 9 م الي 11 م"]'::jsonb WHERE neighborhood = 'برنسيس' AND branch = 'دريم';
+UPDATE branch_regions SET delivery_times = '["من 11ص الي 1 م", "من 3 م الي 5 م", "من 9 م الي 11 م"]'::jsonb WHERE neighborhood = 'الروضة' AND branch = 'دريم';
+UPDATE branch_regions SET delivery_times = '["من 11ص الي 1 م", "من 3 م الي 5 م", "من 9 م الي 11 م"]'::jsonb WHERE neighborhood = 'ريحانة' AND branch = 'دريم';
+UPDATE branch_regions SET delivery_times = '["من 11ص الي 1 م", "من 3 م الي 5 م", "من 9 م الي 11 م"]'::jsonb WHERE neighborhood = 'هرم سيتى' AND branch = 'دريم';
+UPDATE branch_regions SET delivery_times = '["من 11ص الي 1 م", "من 3 م الي 5 م", "من 9 م الي 11 م"]'::jsonb WHERE neighborhood = 'مدينة الانتاج الاعلامي' AND branch = 'دريم';
+UPDATE branch_regions SET delivery_times = '["من 11ص الي 1 م", "من 3 م الي 5 م", "من 9 م الي 11 م"]'::jsonb WHERE neighborhood = 'سكن مصر(تسجل تحت حي مدينة الانتاج الاعلامي)' AND branch = 'دريم';
+UPDATE branch_regions SET delivery_times = '["من 11ص الي 1 م", "من 3 م الي 5 م", "من 9 م الي 11 م"]'::jsonb WHERE neighborhood = 'دار مصر' AND branch = 'دريم';
+UPDATE branch_regions SET delivery_times = '["من 11ص الي 1 م", "من 3 م الي 5 م", "من 9 م الي 11 م"]'::jsonb WHERE neighborhood = 'اوه ويست' AND branch = 'دريم';
+UPDATE branch_regions SET delivery_times = '["من 11ص الي 1 م", "من 3 م الي 5 م", "من 9 م الي 11 م"]'::jsonb WHERE neighborhood = 'ليك دريم' AND branch = 'دريم';
+UPDATE branch_regions SET delivery_times = '["من 11ص الي 1 م", "من 3 م الي 5 م", "من 9 م الي 11 م"]'::jsonb WHERE neighborhood like 'الاشجار%' AND branch = 'دريم';
+UPDATE branch_regions SET delivery_times = '["من 8 ص الي  10 ص", "من 11ص الي 1 م", "من 2 م الي 4 م", "من 4 م الي 6 م", "من 8 ص الي 10 ص", "من 11 م الي 1 ص"]'::jsonb WHERE branch = 'دريم' AND delivery_times = '[]'::jsonb AND region = 'حدائق اكتوبر';

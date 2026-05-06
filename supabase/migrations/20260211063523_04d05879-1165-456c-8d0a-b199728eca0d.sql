@@ -1,0 +1,1 @@
+ALTER TABLE public.test_questions ADD COLUMN time_override integer DEFAULT NULL;

@@ -1,0 +1,2 @@
+ALTER TABLE public.agent_credentials DROP CONSTRAINT IF EXISTS agent_credentials_role_check;
+ALTER TABLE public.agent_credentials ADD CONSTRAINT agent_credentials_role_check CHECK (role IN ('admin', 'employee', 'agent', 'quality', 'leader'));

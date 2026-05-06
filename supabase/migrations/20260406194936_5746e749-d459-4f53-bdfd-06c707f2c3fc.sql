@@ -1,0 +1,1 @@
+ALTER TABLE public.test_questions ADD COLUMN IF NOT EXISTS lob text DEFAULT NULL;

@@ -1,0 +1,2 @@
+ALTER TABLE public.test_questions 
+ALTER COLUMN lob TYPE text[] USING CASE WHEN lob IS NOT NULL THEN ARRAY[lob] ELSE NULL END;

@@ -1,0 +1,1 @@
+UPDATE magazines SET title = 'Hotfood Menu - Magazine', updated_at = now() WHERE id = '6a35cbdf-eaa1-4cab-9679-c6e6107f8755';

@@ -1,0 +1,2 @@
+ALTER TABLE public.agent_credentials DROP CONSTRAINT agent_credentials_role_check;
+ALTER TABLE public.agent_credentials ADD CONSTRAINT agent_credentials_role_check CHECK (role = ANY (ARRAY['admin'::text, 'employee'::text, 'quality'::text]));
